@@ -2,6 +2,8 @@
 
 A free Claude skill that helps English language teachers plan literacy lessons: reading, writing, talk and vocabulary, with assessment and inclusion built in.
 
+> **Rights notice:** *Literacy Essentials for Every Teacher* is © 2026 Alex Quigley (Routledge). All rights in the book belong to its author. This project claims no rights in the book, includes no copy of it, and is not affiliated with or endorsed by the author or publisher.
+
 ## What it does
 
 - Asks about your learners (age, level, class size, needs), lesson length and focus
@@ -21,12 +23,13 @@ A free Claude skill that helps English language teachers plan literacy lessons: 
 
 - `SKILL.md`: intake questions, source use rule, design rules, EFL adaptations, quality check
 - `references/`: core principles, reading, writing, talk, vocabulary, assessment, inclusion, lesson templates
+- `NOTICE.md`: rights notice for the book
 
 ## Source and credit
 
 Built from ideas in *Literacy Essentials for Every Teacher* (Alex Quigley, Routledge, 2026).
 
-The skill is set to extract only the underlying concepts and express them in its own words. It does not copy or abridge the book's text, and it does not replace reading the book. The EFL adaptations are added by this skill. This project is independent and not affiliated with the author or publisher, and it has not been tested in real classrooms.
+The skill is set to extract only the underlying concepts and express them in its own words. It does not copy or abridge the book's text, and it does not replace reading the book. The EFL adaptations are added by this skill. It has not been tested in real classrooms.
 
 ## Made by
 
