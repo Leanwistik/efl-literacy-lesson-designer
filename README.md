@@ -20,15 +20,11 @@ Topic: working from home. Focus: talk and writing.
 Include a one-page student worksheet.
 ```
 
-## How to use it
-
-1. Download this repository as a ZIP once the skill files are in place.
-2. Add it as a skill in Claude.
-3. Describe your class and lesson.
-
 ## Source and credit
 
-Strategies adapted from *Literacy Essentials for Every Teacher* (Alex Quigley, Routledge, 2026). The book is written for first-language classrooms. The EFL adaptations are this skill's own and should not be read as findings from the book. This project is independent and not affiliated with the author or publisher.
+Built from ideas in *Literacy Essentials for Every Teacher* (Alex Quigley, Routledge, 2026).
+
+The skill is set to extract only the underlying concepts and express them in its own words. It does not copy or abridge the book's text, and it does not replace reading the book. The EFL adaptations are added by this skill. This project is independent and not affiliated with the author or publisher.
 
 ## Made by
 
